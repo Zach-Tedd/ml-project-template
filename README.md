@@ -1,6 +1,6 @@
 # Project name
 
-![ci](https://github.com/Zach-Tedd/REPO/actions/workflows/ci.yml/badge.svg)
+![ci](https://github.com/Zach-Tedd/ml-project-template/actions/workflows/ci.yml/badge.svg)
 
 One sentence: what problem, what approach, what result.
 
