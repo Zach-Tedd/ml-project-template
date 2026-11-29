@@ -1,3 +1,15 @@
+<!-- TEMPLATE NOTE: delete from here to the END TEMPLATE NOTE line after creating your repo. -->
+# ml-project-template
+
+**A reusable starting point for reproducible ML projects:** dependency locking with uv, linting with ruff, type checks with mypy, tests with pytest, secret scanning with gitleaks, pre-commit hooks and GitHub Actions CI, plus Docker and a data card and model card.
+
+**Use it:** click **Use this template → Create a new repository**, then replace every placeholder below (the title, the one-line summary, the results table) with your project's details.
+
+Licensed under MIT (see [LICENSE](LICENSE)).
+
+---
+<!-- END TEMPLATE NOTE -->
+
 # Project name
 
 ![ci](https://github.com/Zach-Tedd/ml-project-template/actions/workflows/ci.yml/badge.svg)
